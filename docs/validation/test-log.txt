@@ -1,0 +1,64 @@
+Resolving dependencies...
+Downloading packages...
+  clock 1.1.2 (1.1.3 available)
+  intl 0.20.2 (0.20.3 available)
+  matcher 0.12.19 (0.12.20 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  meta 1.18.0 (1.19.0 available)
+  shared_preferences_foundation 2.5.7 (2.6.2 available)
+  stack_trace 1.12.1 (1.12.2 available)
+  test_api 0.7.11 (0.7.15 available)
+  vector_math 2.2.0 (2.4.4 available)
+  web 1.1.1 (1.1.2 available)
+Got dependencies!
+10 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart
+00:00 +0: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: (setUpAll)
+00:00 +0: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: a new installation starts empty
+00:00 +1: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: a new installation starts empty
+00:00 +2: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: a new installation starts empty
+00:00 +3: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: saved plans survive store recreation and retain the last valid snapshot
+00:00 +4: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Applicability and retained records programme and language edits retain hidden and personal records
+00:00 +5: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: malformed current data can recover a valid prior plan without erasing raw data
+00:00 +6: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Next actions and progress no-date plans still offer work for the current stage
+00:00 +7: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: two unreadable snapshots cause an error and remain available for recovery
+00:00 +8: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Next actions and progress targets sort chronologically and finished or skipped work is not next
+00:00 +9: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Next actions and progress targets sort chronologically and finished or skipped work is not next
+00:00 +10: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: a future-version recovery snapshot is not treated as an empty plan
+00:00 +11: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Next actions and progress skip changes the denominator and undo restores unfinished work
+00:00 +12: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: a failed main write leaves the current plan reloadable
+00:00 +13: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Next actions and progress editing or clearing a target preserves the task status and note
+00:00 +14: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: clear removes both snapshots while keeping other application preferences
+00:00 +15: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Persistence failures and editing failed profile, status and personal writes leave the old plan intact
+00:00 +16: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/storage_test.dart: a failed clear leaves the latest plan available, never only stale recovery data
+00:00 +17: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Persistence failures and editing personal task title and stage can change without losing its record
+00:00 +18: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Persistence failures and editing invalid personal edits and unknown IDs do not change the plan
+00:00 +19: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Persistence failures and editing an in-flight save rejects another mutation instead of losing updates
+00:00 +20: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Persistence failures and editing reset clears storage; clear failure keeps the visible plan
+00:00 +21: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Backups and reloading export/import/reload preserves the full editable plan
+00:00 +22: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Backups and reloading invalid backup variants cannot replace an existing plan
+00:00 +23: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Backups and reloading invalid calendar dates and contradictory completion states are rejected
+00:00 +24: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: Backups and reloading a valid backup is not adopted when its write fails
+00:00 +25: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/domain_test.dart: (tearDownAll)
+00:00 +25: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: (setUpAll)
+00:00 +25: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: onboarding requires a stage and preserves unknown programme and stay defaults
+00:03 +26: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: a failed onboarding save keeps user entries available for retry
+00:03 +27: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: a next task can be marked done and reopened without implying approval
+00:04 +28: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: task editing saves notes and a chosen date, then allows the date to be cleared
+00:06 +29: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: plan stage filtering exposes completed work and an actionable empty state
+Test driver restored scroll from 776.0 to 0.0 before locating Found 0 widgets with key [<'plan-stage-arrival'>]: []
+00:06 +30: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: guide search supports an empty result, reset and Korean keywords
+Test driver restored scroll from 367.6363636363635 to 0.0 before locating Found 0 widgets with key [<'guide-search'>]: []
+00:07 +31: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: profile and language edits update Korean UI while preserving existing planning data
+00:08 +32: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: 360px screens remain usable at 2x text scale through the core pages
+00:08 +33: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: an official-link failure offers feedback and does not complete the task
+00:09 +34: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: a personal task can be created, renamed, reassigned and deleted through the UI
+Test driver restored scroll from 20.0 to 0.0 before locating Found 0 widgets with key [<'task-personal-1796518800000000'>]: []
+Test driver restored scroll from 360.0 to 0.0 before locating Found 0 widgets with key [<'plan-stage-arrival'>]: []
+00:10 +35: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: invalid backup input shows an error and preserves the saved plan and pasted text
+00:10 +36: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: valid backup input replaces the plan through the restore dialog
+Test driver restored scroll from 678.0 to 0.0 before locating Found 0 widgets with text "Restored campus": []
+00:11 +37: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: cancelling deletion leaves the full plan and recovery decision untouched
+00:11 +38: C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart: (tearDownAll)
+00:11 +38: All tests passed!

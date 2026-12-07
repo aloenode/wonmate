@@ -1,0 +1,158 @@
+{
+  "as_of": "2026-12-06",
+  "scope": {
+    "population": "한국 유학생 초기정착 안내의 기존 대안과 비용 지불 구조",
+    "critical_dimensions": [
+      "기존 해결 방식과 지불주체"
+    ],
+    "limits": "공개 원문·Product Brief 대조. 실계정/정확도/효과/계약 의사 미검증."
+  },
+  "products": [
+    {
+      "id": "kori",
+      "name": "Study in Korea/Kori",
+      "variant": "공식 포털",
+      "stage": "released"
+    },
+    {
+      "id": "hirevisa",
+      "name": "HireVisa",
+      "variant": "대학 제휴 홈페이지",
+      "stage": "released"
+    },
+    {
+      "id": "unibuddy",
+      "name": "Unibuddy",
+      "variant": "대학 구독 모델",
+      "stage": "released"
+    },
+    {
+      "id": "wonmate",
+      "name": "WonMate",
+      "variant": "로컬우선 MVP 범위",
+      "stage": "prototype"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "product_ids": [
+        "kori"
+      ],
+      "kind": "official_product",
+      "url": "https://www.studyinkorea.go.kr/ko/main.do",
+      "checked_at": "2026-12-06",
+      "scope": "유학 준비·생활·장학·공식문의 경로",
+      "locator": "메뉴와 준비단계·KoriUI",
+      "identity_confirmed": true,
+      "access": "text"
+    },
+    {
+      "id": "S2",
+      "product_ids": [
+        "hirevisa"
+      ],
+      "kind": "official_product",
+      "url": "https://www.hirevisa.com/en",
+      "checked_at": "2026-12-06",
+      "scope": "체류·금융·통신·주거 제휴와 No outsourcing fees 설명",
+      "locator": "University & Institution Partnership절",
+      "identity_confirmed": true,
+      "access": "text"
+    },
+    {
+      "id": "S3",
+      "product_ids": [
+        "unibuddy"
+      ],
+      "kind": "official_manual",
+      "url": "https://www.ucl.ac.uk/research-innovation/case-studies/2026/feb/ucl-backed-company-helps-millions-students-choose-best-university-them",
+      "checked_at": "2026-12-06",
+      "scope": "도입 대학 UCL의 파트너600+·191개국·대학구독·재학생연결 설명",
+      "locator": "본문76~97행",
+      "identity_confirmed": true,
+      "access": "text"
+    },
+    {
+      "id": "P1",
+      "product_ids": [
+        "wonmate"
+      ],
+      "kind": "project_document",
+      "path": "C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/docs/project/PRODUCT_BRIEF.md",
+      "checked_at": "2026-12-06",
+      "scope": "규칙기반계획·공식자료·로컬저장·대학연동/생성AI제외",
+      "locator": "Product decision / Must / Explicitly excluded",
+      "identity_confirmed": true,
+      "access": "text"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "product_id": "kori",
+      "dimension": "기존 해결 방식과 지불주체",
+      "statement": "공식 포털이 유학·생활·장학·문의 경로를 제공한다.",
+      "status": "source_reported",
+      "source_ids": [
+        "S1"
+      ],
+      "decision_critical": true
+    },
+    {
+      "id": "C2",
+      "product_id": "hirevisa",
+      "dimension": "기존 해결 방식과 지불주체",
+      "statement": "체류·금융·통신·주거 관련 대학부서 제휴를 소개하며 대학 outsourcing fee 없음이라고 설명한다.",
+      "status": "source_reported",
+      "source_ids": [
+        "S2"
+      ],
+      "decision_critical": true
+    },
+    {
+      "id": "C3",
+      "product_id": "unibuddy",
+      "dimension": "기존 해결 방식과 지불주체",
+      "statement": "대학 구독으로 재학생-예비학생 연결을 제공하는 모델을 UCL이 소개한다.",
+      "status": "source_reported",
+      "source_ids": [
+        "S3"
+      ],
+      "decision_critical": true
+    },
+    {
+      "id": "C4",
+      "product_id": "wonmate",
+      "dimension": "기존 해결 방식과 지불주체",
+      "statement": "일반안내·개인계획 로컬MVP로 실제 과업을 검증하고 대학 구축/운영을 지불 가설로 검토한다.",
+      "status": "planned",
+      "source_ids": [
+        "P1"
+      ],
+      "decision_critical": true
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "D1",
+      "dimension": "기존 해결 방식과 지불주체",
+      "product_ids": [
+        "kori",
+        "hirevisa",
+        "unibuddy",
+        "wonmate"
+      ],
+      "claim_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "statement": "무료공식안내·기존제휴가 있으므로 단순정보재포장으로 유료선택이유를 확정할 수 없고 과업완수·문의운영비를 별도검증해야 한다.",
+      "kind": "differentiation_opportunity",
+      "status": "hypothesis",
+      "reason": "현재 대안이 존재한다는 좁은 관찰이며 기존 제품보다 우수하거나 특정 학교에서 기능이 없다는 결론이 아니다."
+    }
+  ]
+}

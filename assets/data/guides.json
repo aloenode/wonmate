@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-06",
+  "contentLanguage": [
+    "ko",
+    "en"
+  ],
+  "guides": [
+    {
+      "id": "admission-pack",
+      "stage": "before",
+      "category": "documents",
+      "title": {
+        "ko": "입학 서류 받아 두기",
+        "en": "Keep your admission documents"
+      },
+      "summary": {
+        "ko": "비자 준비에 필요한 학교 발급 서류를 받아 두세요.",
+        "en": "Get the university documents needed for your visa."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange",
+          "language"
+        ],
+        "stayIntent": "all",
+        "arrival": "before"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "학교의 입학 안내",
+          "en": "Your admission instructions"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "입학허가서의 이름·과정을 확인하세요.",
+          "en": "Check your name and programme on the admission letter."
+        },
+        {
+          "ko": "학교가 발급할 비자 서류를 요청해 보관하세요.",
+          "en": "Request and keep the university’s visa documents."
+        }
+      ],
+      "completion": {
+        "ko": "필요한 학교 발급 서류를 받아 보관했습니다.",
+        "en": "I have received and saved the required university documents."
+      },
+      "source": {
+        "title": "Student Visa and Stay Status",
+        "publisher": "국립국제교육원 · Study in Korea",
+        "url": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "school-confirmation-required",
+      "caution": {
+        "ko": "학교별 발급 방식과 추가 서류는 확인이 필요합니다.",
+        "en": "Issuing procedures and additional documents vary by university."
+      },
+      "officialDeadline": null,
+      "recurrence": null,
+      "keywords": [
+        "입학 서류 받아 두기",
+        "Keep your admission documents",
+        "documents",
+        "admission letter",
+        "certificate of admission",
+        "입학허가서",
+        "표준입학허가서"
+      ]
+    },
+    {
+      "id": "student-visa",
+      "stage": "before",
+      "category": "immigration",
+      "title": {
+        "ko": "비자 준비·신청하기",
+        "en": "Prepare and apply for your visa"
+      },
+      "summary": {
+        "ko": "내 과정과 공관 안내에 맞춰 신청을 준비하세요.",
+        "en": "Prepare your application using programme and embassy guidance."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange",
+          "language"
+        ],
+        "stayIntent": "all",
+        "arrival": "before"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "입학허가서와 공관 안내",
+          "en": "Admission letter and embassy instructions"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "학위·교환 과정의 D-2, 어학 과정의 D-4-1 안내를 확인하세요.",
+          "en": "Check D-2 guidance for degree/exchange study or D-4-1 for language training."
+        },
+        {
+          "ko": "관할 한국 공관의 최신 서류와 신청 절차를 따르세요.",
+          "en": "Follow your Korean embassy or consulate’s current application instructions."
+        }
+      ],
+      "completion": {
+        "ko": "공관 안내에 따라 신청하고 접수 기록을 보관했습니다.",
+        "en": "I have applied as instructed and kept the submission record."
+      },
+      "source": {
+        "title": "Student Visa and Stay Status",
+        "publisher": "국립국제교육원 · Study in Korea",
+        "url": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "official-general",
+      "caution": {
+        "ko": "최종 발급·입국 허가는 기관에서 결정합니다.",
+        "en": "Authorities decide visa issuance and admission."
+      },
+      "officialDeadline": null,
+      "recurrence": null,
+      "keywords": [
+        "내 과정의 비자 확인하기",
+        "Check the visa for your programme",
+        "immigration",
+        "visa",
+        "D-2",
+        "D-4",
+        "embassy",
+        "consulate",
+        "비자",
+        "공관"
+      ]
+    },
+    {
+      "id": "housing-plan",
+      "stage": "before",
+      "category": "housing",
+      "title": {
+        "ko": "첫 거주지 정하기",
+        "en": "Arrange your first place to stay"
+      },
+      "summary": {
+        "ko": "기숙사 입주 조건이나 실제 거주지를 확인하세요.",
+        "en": "Confirm dormitory conditions or another place to stay."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange",
+          "language"
+        ],
+        "stayIntent": "all",
+        "arrival": "before"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "학교 기숙사 안내 또는 주거 계약",
+          "en": "Dormitory instructions or housing agreement"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "기숙사 신청·입주 조건을 학교에 확인하세요.",
+          "en": "Ask your university about dormitory application and move-in conditions."
+        },
+        {
+          "ko": "교외 주거는 현장·계약을 확인하고, 방문이 어렵다면 학교에 확인 방법을 물어보세요.",
+          "en": "Check the property and agreement. If you cannot visit, ask your university how to check."
+        }
+      ],
+      "completion": {
+        "ko": "입주 가능한 거주지와 입주 방법을 확인했습니다.",
+        "en": "I have confirmed accommodation and how to move in."
+      },
+      "source": {
+        "title": "Living and Housing Information",
+        "publisher": "국립국제교육원 · Study in Korea",
+        "url": "https://www.studyinkorea.go.kr/eng/life/livingAndHousing.do",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "school-confirmation-required",
+      "caution": {
+        "ko": "학교별 기한·비용은 다릅니다. 앱은 계약을 확인하지 않습니다.",
+        "en": "Dates and costs vary. This app does not verify contracts."
+      },
+      "officialDeadline": null,
+      "recurrence": null,
+      "keywords": [
+        "첫 거주지 정하기",
+        "Arrange your first place to stay",
+        "housing",
+        "dormitory",
+        "dorm",
+        "accommodation",
+        "rent",
+        "기숙사",
+        "숙소",
+        "주거"
+      ]
+    },
+    {
+      "id": "residence-registration",
+      "stage": "arrival",
+      "category": "immigration",
+      "title": {
+        "ko": "체류등록 준비·신청하기",
+        "en": "Prepare and apply for residence registration"
+      },
+      "summary": {
+        "ko": "장기체류 등록 대상·경로를 확인하세요.",
+        "en": "Check registration eligibility and application routes."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange",
+          "language"
+        ],
+        "stayIntent": "over90",
+        "arrival": "after"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "내 체류자격·입국일·거주지 자료",
+          "en": "Your stay status, entry date and residence evidence"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "공식 대상·준비 목록을 대조하세요.",
+          "en": "Check the official eligibility and document list."
+        },
+        {
+          "ko": "학교 또는 관할 출입국 안내에 따라 접수하세요.",
+          "en": "Submit through your university or the relevant immigration route."
+        }
+      ],
+      "completion": {
+        "ko": "등록 신청을 접수했습니다. 발급은 별도 확인합니다.",
+        "en": "I have submitted my application. Issuance is checked separately."
+      },
+      "source": {
+        "title": "Residence Eligibility and Stay Duration",
+        "publisher": "국립국제교육원 · Study in Korea (Hi Korea 안내 인용)",
+        "url": "https://www.studyinkorea.go.kr/in/life/residenceAndStayInfo.do?tab=stay-extension",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "official-general",
+      "caution": {
+        "ko": "90일 초과 체류는 원칙적으로 입국 90일 이내 등록합니다. 예외·자격변경은 확인하세요.",
+        "en": "Stays over 90 days generally require registration within 90 days of entry. Check exceptions and status changes."
+      },
+      "officialDeadline": null,
+      "recurrence": null,
+      "keywords": [
+        "체류등록 준비·신청하기",
+        "Prepare and apply for residence registration",
+        "immigration",
+        "ARC",
+        "RC",
+        "residence card",
+        "registration",
+        "외국인등록",
+        "체류등록",
+        "체류카드"
+      ]
+    },
+    {
+      "id": "health-coverage",
+      "stage": "arrival",
+      "category": "health",
+      "title": {
+        "ko": "건강보험 적용 확인하기",
+        "en": "Confirm your health coverage"
+      },
+      "summary": {
+        "ko": "내 체류자격의 적용일과 고지 내역을 확인하세요.",
+        "en": "Confirm your coverage start and payment notice."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange",
+          "language"
+        ],
+        "stayIntent": "all",
+        "arrival": "after"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "내 체류자격과 보험 안내",
+          "en": "Your stay status and insurance information"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "국민건강보험공단에서 본인의 가입 상태·적용일을 확인하세요.",
+          "en": "Confirm your enrolment and start date with NHIS."
+        },
+        {
+          "ko": "적용 전 공백과 개인 보험 조건을 확인하고 고지서를 살펴보세요.",
+          "en": "Check any coverage gap, private policy conditions and your bill."
+        }
+      ],
+      "completion": {
+        "ko": "적용 시작일과 필요한 납부·문의 사항을 확인했습니다.",
+        "en": "I have confirmed my coverage start and payment or enquiry needs."
+      },
+      "source": {
+        "title": "2026 외국인 유학생 건강보험 제도 안내",
+        "publisher": "경희대학교 국제처 · 국민건강보험공단 자료 안내",
+        "url": "https://isss.khu.ac.kr/globalcenter/user/bbs/BMSR00040/view.do?boardId=530389&menuNo=7900065",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "official-general",
+      "caution": {
+        "ko": "D-2와 D-4의 적용 시점은 다릅니다. 앱이 가입·면제 여부나 보험료를 판정하지 않습니다.",
+        "en": "D-2 and D-4 start rules differ. The app does not decide enrolment, exemptions or premiums."
+      },
+      "officialDeadline": null,
+      "recurrence": null,
+      "keywords": [
+        "건강보험 적용 확인하기",
+        "Confirm your health coverage",
+        "health",
+        "NHIS",
+        "insurance",
+        "건강보험",
+        "보험"
+      ]
+    },
+    {
+      "id": "bank-preparation",
+      "stage": "arrival",
+      "category": "daily-life",
+      "title": {
+        "ko": "은행 방문 준비하기",
+        "en": "Prepare for a bank visit"
+      },
+      "summary": {
+        "ko": "방문할 은행에 필요한 자료와 가능 업무를 확인하세요.",
+        "en": "Ask your chosen bank what to bring and what is available."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange",
+          "language"
+        ],
+        "stayIntent": "all",
+        "arrival": "after"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "은행이 안내한 신분·거래목적 자료",
+          "en": "Identity and transaction-purpose evidence requested by the bank"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "선택한 지점에 내 신분증 상태와 필요한 자료를 문의하세요.",
+          "en": "Ask the branch what documents it accepts in your situation."
+        },
+        {
+          "ko": "안내받은 자료를 준비하고 방문 일정을 정하세요.",
+          "en": "Prepare the requested documents and plan your visit."
+        }
+      ],
+      "completion": {
+        "ko": "해당 지점의 준비 서류와 방문 계획을 확인했습니다.",
+        "en": "I have confirmed the branch’s documents and my visit plan."
+      },
+      "source": {
+        "title": "Bank Account Opening Guide — MIRAE Campus example",
+        "publisher": "연세대학교 미래캠퍼스 대학원",
+        "url": "https://ycms.yonsei.ac.kr/global/school.do?articleNo=75559&mode=view",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "school-confirmation-required",
+      "caution": {
+        "ko": "은행별 심사가 다릅니다. 출처는 한 캠퍼스의 사례이며 상품 추천이나 계좌 개설 보장이 아닙니다.",
+        "en": "Checks vary by bank. The source is one campus example, not a product recommendation or account guarantee."
+      },
+      "officialDeadline": null,
+      "recurrence": null,
+      "keywords": [
+        "은행 방문 준비하기",
+        "Prepare for a bank visit",
+        "daily-life",
+        "bank",
+        "account",
+        "은행",
+        "계좌"
+      ]
+    },
+    {
+      "id": "semester-plan",
+      "stage": "semester",
+      "category": "academic",
+      "title": {
+        "ko": "이번 학기 일정 확인하기",
+        "en": "Check this semester’s dates"
+      },
+      "summary": {
+        "ko": "내 학적에 맞는 수강·등록 일정을 찾아 두세요.",
+        "en": "Find course and enrolment dates for your student status."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange"
+        ],
+        "stayIntent": "all",
+        "arrival": "all"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "소속 학교의 현재 학기 공지",
+          "en": "Your university’s current semester notices"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "학교 공식 공지에서 수강신청·변경·등록 기간을 찾으세요.",
+          "en": "Find course registration, changes and enrolment dates in official notices."
+        },
+        {
+          "ko": "내 학년·과정에 해당하는 일정을 개인 계획에 기록하세요.",
+          "en": "Record the dates that apply to your year and programme."
+        }
+      ],
+      "completion": {
+        "ko": "현재 학기 적용 일정을 찾아 기록했습니다.",
+        "en": "I have found and recorded the dates that apply this semester."
+      },
+      "source": {
+        "title": "수업 · 수강신청 규정 (학교별 확인의 예)",
+        "publisher": "한라대학교",
+        "url": "https://www.halla.ac.kr/kr/207/subview.do",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "school-confirmation-required",
+      "caution": {
+        "ko": "출처는 학교별 절차 차이의 사례입니다. 내 학교의 날짜를 별도로 확인해야 합니다.",
+        "en": "The source illustrates university-specific procedures. Confirm your own university’s dates."
+      },
+      "officialDeadline": null,
+      "recurrence": "semester",
+      "keywords": [
+        "이번 학기 일정 확인하기",
+        "Check this semester’s dates",
+        "academic",
+        "course",
+        "enrolment",
+        "schedule",
+        "수강신청",
+        "등록",
+        "학사일정"
+      ]
+    },
+    {
+      "id": "scholarship-check",
+      "stage": "semester",
+      "category": "funding",
+      "title": {
+        "ko": "장학·지원 공고 확인하기",
+        "en": "Check scholarships and support"
+      },
+      "summary": {
+        "ko": "지원 대상과 제출 조건을 공고에서 확인하세요.",
+        "en": "Check eligibility and submission rules in the announcement."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange",
+          "language"
+        ],
+        "stayIntent": "all",
+        "arrival": "all"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "현재 모집 중인 공식 공고",
+          "en": "A current official announcement"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "학교나 장학 운영기관의 공식 공고를 찾으세요.",
+          "en": "Find the official university or scholarship-provider announcement."
+        },
+        {
+          "ko": "대상·기한·서류를 확인하고 불명확한 조건은 담당자에게 물어보세요.",
+          "en": "Check eligibility, dates and documents; ask the provider about unclear conditions."
+        }
+      ],
+      "completion": {
+        "ko": "지원 가능한 공고를 확인했거나 해당 공고가 없음을 확인했습니다.",
+        "en": "I have identified an applicable opportunity or confirmed none is currently available."
+      },
+      "source": {
+        "title": "Scholarships",
+        "publisher": "국립국제교육원 · Study in Korea",
+        "url": "https://studyinkorea.go.kr/en/plan/scholarship.do",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "school-confirmation-required",
+      "caution": {
+        "ko": "앱은 자격·선정을 보장하지 않습니다. 어학·교환 과정은 적용 여부를 개별 확인하세요.",
+        "en": "The app does not guarantee eligibility or selection. Check language/exchange eligibility individually."
+      },
+      "officialDeadline": null,
+      "recurrence": "semester",
+      "keywords": [
+        "장학·지원 공고 확인하기",
+        "Check scholarships and support",
+        "funding",
+        "scholarship",
+        "지원금",
+        "장학금"
+      ]
+    },
+    {
+      "id": "stay-expiry",
+      "stage": "semester",
+      "category": "immigration",
+      "title": {
+        "ko": "체류 만료일 확인하기",
+        "en": "Check your stay expiry"
+      },
+      "summary": {
+        "ko": "계속 체류하려면 허가기간을 확인하세요.",
+        "en": "Check your authorised stay before planning to remain."
+      },
+      "audience": {
+        "studentTypes": [
+          "degree",
+          "exchange",
+          "language"
+        ],
+        "stayIntent": "all",
+        "arrival": "after"
+      },
+      "prerequisiteIds": [],
+      "requiredItems": [
+        {
+          "ko": "본인의 허가된 체류기간",
+          "en": "Your authorised period of stay"
+        }
+      ],
+      "steps": [
+        {
+          "ko": "공식 기록에서 본인의 만료일을 확인하세요.",
+          "en": "Confirm your expiry date in your official record."
+        },
+        {
+          "ko": "계속 체류하려면 만료 전에 연장 경로와 자격별 자료를 확인하세요.",
+          "en": "If staying longer, check extension procedures and status-specific documents before expiry."
+        }
+      ],
+      "completion": {
+        "ko": "만료일과 다음 절차를 기록했습니다.",
+        "en": "I have recorded my expiry and next step."
+      },
+      "source": {
+        "title": "Residence Eligibility and Stay Duration",
+        "publisher": "국립국제교육원 · Study in Korea (Hi Korea 안내 인용)",
+        "url": "https://www.studyinkorea.go.kr/in/life/residenceAndStayInfo.do?tab=stay-extension",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": "official-general",
+      "caution": {
+        "ko": "계획일은 공식 기한이 아닙니다. 허가는 별도 확인하세요.",
+        "en": "Planning dates are not official deadlines. Confirm permission separately."
+      },
+      "officialDeadline": null,
+      "recurrence": "semester",
+      "keywords": [
+        "체류 만료일과 다음 절차 확인",
+        "Check your stay expiry and next step",
+        "immigration",
+        "visa extension",
+        "stay extension",
+        "expiry",
+        "체류 연장",
+        "비자 연장",
+        "만료"
+      ]
+    }
+  ]
+}

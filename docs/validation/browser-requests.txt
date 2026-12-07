@@ -1,0 +1,25 @@
+### Result
+3. [GET] http://127.0.0.1:8771/canvaskit/chromium/canvaskit.wasm => [200] OK
+7. [GET] http://127.0.0.1:8771/assets/FontManifest.json => [200] OK
+8. [GET] http://127.0.0.1:8771/assets/fonts/MaterialIcons-Regular.otf => [200] OK
+9. [GET] https://fonts.gstatic.com/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2 => [200]
+10. [GET] http://127.0.0.1:8771/assets/assets/data/guides.json => [200] OK
+11. [GET] https://fonts.gstatic.com/s/notosanskr/v36/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzuoyeLGC5nwuDo-KBTUm6CryotyJROlrnQ.118.woff2 => [200]
+12. [GET] https://fonts.gstatic.com/s/notosanskr/v36/PbyxFmXiEBPT4ITbgNA5Cgms3VYcOA-vvnIzzuoyeLGC5nwuDo-KBTUm6CryotyJROlrnQ.117.woff2 => [200]
+13. [GET] https://fonts.gstatic.com/s/notosanssymbols/v43/rP2up3q65FkAtHfwd-eIS2brbDN6gxP34F9jRRCe4W3gfQ8gb_VFRkzrbQ.woff2 => [200]
+16. [GET] http://127.0.0.1:8771/canvaskit/chromium/canvaskit.wasm => [200] OK
+20. [GET] http://127.0.0.1:8771/assets/FontManifest.json => [200] OK
+21. [GET] http://127.0.0.1:8771/assets/fonts/MaterialIcons-Regular.otf => [200] OK
+22. [GET] http://127.0.0.1:8771/assets/assets/fonts/Manrope.ttf => [200] OK
+23. [GET] http://127.0.0.1:8771/assets/assets/fonts/NotoSansKR.ttf => [200] OK
+24. [GET] https://fonts.gstatic.com/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2 => [200]
+25. [GET] http://127.0.0.1:8771/assets/assets/data/guides.json => [200] OK
+28. [GET] http://127.0.0.1:8771/canvaskit/chromium/canvaskit.wasm => [200] OK
+32. [GET] http://127.0.0.1:8771/assets/FontManifest.json => [200] OK
+33. [GET] http://127.0.0.1:8771/assets/fonts/MaterialIcons-Regular.otf => [200] OK
+34. [GET] http://127.0.0.1:8771/assets/assets/fonts/Manrope.ttf => [200] OK
+35. [GET] http://127.0.0.1:8771/assets/assets/fonts/NotoSansKR.ttf => [200] OK
+36. [GET] https://fonts.gstatic.com/s/roboto/v32/KFOmCnqEu92Fr1Me4GZLCzYlKw.woff2 => [200]
+37. [GET] http://127.0.0.1:8771/assets/assets/data/guides.json => [200] OK
+
+Note: 15 static requests not shown, run with --static option to see them.

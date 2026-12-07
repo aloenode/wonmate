@@ -1,0 +1,18 @@
+00:00 +0: loading C:/Users/ekeke/.codex/visualizations/2026/12/04/01a23eee-fb25-7710-acd4-090cc8a4e717/wonmate/test/widget_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: onboarding requires a stage and preserves unknown programme and stay defaults
+00:01 +1: a failed onboarding save keeps user entries available for retry
+00:02 +2: a next task can be marked done and reopened without implying approval
+00:03 +3: task editing saves notes and a chosen date, then allows the date to be cleared
+00:04 +4: plan stage filtering exposes completed work and an actionable empty state
+Test driver restored scroll from 776.0 to 0.0 before locating Found 0 widgets with key [<'plan-stage-arrival'>]: []
+00:05 +5: guide search supports an empty result, reset and Korean keywords
+Test driver restored scroll from 367.6363636363635 to 0.0 before locating Found 0 widgets with key [<'guide-search'>]: []
+00:05 +6: profile and language edits update Korean UI while preserving existing planning data
+00:06 +7: 360px screens remain usable at 2x text scale through the core pages
+00:07 +8: an official-link failure offers feedback and does not complete the task
+00:07 +9: a personal task can be created, renamed, reassigned and deleted through the UI
+Test driver restored scroll from 20.0 to 0.0 before locating Found 0 widgets with key [<'task-personal-1796518800000000'>]: []
+Test driver restored scroll from 360.0 to 0.0 before locating Found 0 widgets with key [<'plan-stage-arrival'>]: []
+00:09 +10: (tearDownAll)
+00:09 +10: All tests passed!

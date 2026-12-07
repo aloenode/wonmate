@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-06",
+  "name": "WonMate MVP · 2026-12-06",
+  "fileKey": "cREg6t7zCzZwepxfAQkD8Z",
+  "url": "https://www.figma.com/design/cREg6t7zCzZwepxfAQkD8Z?node-id=4-264",
+  "boardNodeId": "4:264",
+  "foundationsNodeId": "2:44",
+  "originalFileModified": false,
+  "screens": [
+    {"name": "Next", "nodeId": "4:265", "width": 390, "height": 844},
+    {"name": "Plan", "nodeId": "4:320", "width": 390, "height": 844},
+    {"name": "Guide detail", "nodeId": "4:385", "width": 390, "height": 844},
+    {"name": "Profile", "nodeId": "4:429", "width": 390, "height": 844}
+  ],
+  "audit": {
+    "textNodes": 80,
+    "instances": 51,
+    "mainComponents": 7,
+    "autoLayoutNodes": 74,
+    "boundNodes": 185,
+    "primitiveVariables": 16,
+    "semanticVariables": 9,
+    "fontFamilies": ["Manrope"],
+    "imageFilledNodes": 0,
+    "fullCompositionVisuallyInspected": true
+  },
+  "scope": "Editable English design states aligned to the Flutter app; not a runtime prototype or a pixel-identical platform capture. Generic labels and public preparation guidance only. Scroll content is retained below the viewport.",
+  "localScreenshotSaved": false,
+  "screenshotLimit": "Local HTTPS fetch blocked; inline Figma screenshot was inspected."
+}
