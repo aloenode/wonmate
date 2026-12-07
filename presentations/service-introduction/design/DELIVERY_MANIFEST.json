@@ -1,0 +1,17 @@
+{
+  "htmlSha256": "17c916ccb5de9062fa4c09202b70193b3b4067ff15c767aeb86aab592fd2a8ed",
+  "pdfSha256": "be7ec7d4cfd07d3617871e24b54cc8186b00c4e64df7dde0e3b8b230d27a08ad",
+  "pages": 25,
+  "pdfBytes": 13349487,
+  "restrictedWording": false,
+  "referenceSlides": false,
+  "pdfPageImagesRendered": 25,
+  "offlineHtmlExternalRequests": 0,
+  "keyboardNextAndNotesAndOverview": true,
+  "htmlTextOutsideCanvas": 0,
+  "export": "same HTML, Reveal.js ?print-pdf, Chromium printBackground=true, preferCSSPageSize=true",
+  "outputs": [
+    "output/WonMate_서비스소개.html",
+    "output/WonMate.pdf"
+  ]
+}

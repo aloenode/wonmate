@@ -67,3 +67,6 @@ key.properties
 *.pfx
 # Reproducible presentation review output
 presentations/**/build/
+
+# Duplicate presentation transfer archives
+presentations/**/output/*.zip

@@ -1,0 +1,30 @@
+{
+  "mode": "built-in image_gen",
+  "hero": "Use case: illustration-story. Asset type: editorial cover artwork for a Korean international-student settlement service presentation, 16:9 landscape. Primary request: an elegant original dimensional paper-cut editorial illustration, NOT a photograph. One young adult international university student with a deep forest green backpack and a small rolling suitcase walks from the foreground toward a welcoming contemporary Korean university campus entrance, a winding pale mint path leading forward. Mature premium magazine illustration, hand-crafted paper layers, subtle fine paper texture, sophisticated simple architectural forms, graceful natural proportions, rounded tree canopies, no childish cartoon look. Composition: subject and campus occupy right two-thirds, left third is very quiet solid ivory negative space for editable Korean text to be overlaid later. Large recognizable silhouette at thumbnail size. Soft morning light. Palette strictly ivory #FAFBF7, deep teal green #183E3A, green #17685B, pale mint #DCEFE4, small warm yellow accents. No text, letters, numbers, logos, watermark, UI screens, fake Korean signage. No visible passport or personal data. Clean uncluttered scene, refined optimistic mood.",
+  "scenes": [
+    [
+      "arrival",
+      "Use case: illustration-story. Asset type: full-height editorial illustration for a Korean international-student settlement service slide. Original dimensional layered paper-cut art matching a refined green and ivory editorial brand. A young adult female international student with brown hair tied back, forest-green backpack, ivory shirt, green trousers, small pale mint rolling suitcase stands just inside a contemporary Korean airport arrivals hall, looking toward two diverging wayfinding paths with a mildly uncertain but hopeful posture. Wide 16:9 composition with student and architecture concentrated on the right two-thirds; quiet ivory left third reserved for editable title. Large window, one distant airplane silhouette, minimal floor geometry, subtle layered paper texture, soft morning light, elegant natural proportions. Palette #183E3A #17685B #DCEFE4 #FAFBF7, very small warm yellow. NOT a photograph. No text, letters, numbers, logos, screens or watermark. No readable documents or personal identifiers."
+    ],
+    [
+      "preparation",
+      "Use case: illustration-story. Asset type: editorial illustration for a service presentation. Premium original dimensional paper-cut art. An adult female international university student, brown hair tied back, ivory top and deep green trousers, seated at a simple desk looking thoughtfully at a smartphone held naturally in one hand. A few blank paper forms, a closed green notebook, mint pencil cup, green backpack on chair. Smartphone angled away, blank screen with no UI or text. Small apartment study corner, campus tree visible through window. Main student and desk concentrated on right 60 percent; left has generous uninterrupted pale ivory space. Wide 16:9. Deep forest green and mint with ivory, modest warm yellow accent, fine paper texture, softly sculpted shapes and clean realistic proportions. Calm organized editorial style, not childish, not photorealistic. No text, letters, numbers, logos, watermark, passports or sensitive documents."
+    ],
+    [
+      "campus",
+      "Use case: illustration-story. Asset type: editorial closing and partnership visual for international student settlement presentation. Premium original dimensional layered paper-cut illustration. Two adult international university students meet an adult university support staff member at a welcoming university information desk inside a bright Korean campus building. One student female with brown hair tied back, green backpack, ivory top and forest green trousers; another student with short dark hair and mint overshirt. Equal respectful eye level, relaxed positive interaction, no high-five or handshake. Through large window a simple contemporary campus courtyard with green trees. Wide 16:9 composition, people and desk to right two-thirds, left third quiet ivory negative space for editable title. Elegant natural proportions, subtle paper grain, green #17685B deep forest #183E3A pale mint #DCEFE4 ivory #FAFBF7 and tiny yellow accents. Clearly an editorial illustration, not a documentary photo. No text, letters, signage, screens, numbers, logos or watermark."
+    ]
+  ],
+  "savedFiles": [
+    "assets/hero.png",
+    "assets/arrival.png",
+    "assets/preparation.png",
+    "assets/campus.png"
+  ],
+  "usedInDeck": [
+    "assets/hero.png",
+    "assets/arrival.png",
+    "assets/campus.png"
+  ],
+  "note": "preparation illustration retained as unused source; no project asset is referenced only from the generated-images cache"
+}

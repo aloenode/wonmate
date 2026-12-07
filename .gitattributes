@@ -4,4 +4,4 @@
 *.pdf binary
 *.ttf binary
 *.woff2 binary
-presentations/**/output/*.html -diff
+presentations/**/output/*.html -diff -text
